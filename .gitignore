@@ -1,0 +1,22 @@
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Environment and secrets
+.env
+client_secret*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Workspace (generated files)
+workspace/
